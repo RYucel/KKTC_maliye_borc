@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-08 07:30:30",
+  "last_updated": "2026-12-09 07:41:37",
   "sources": {
     "tlRaw": {
       "url": "https://mb.gov.ct.tr/tr/dibs-ihaleleri",
       "status": "ok",
-      "rows": 71,
+      "rows": 72,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     },
     "fxRaw": {
       "url": "https://mb.gov.ct.tr/tr/node/4717",
       "status": "ok",
-      "rows": 211,
+      "rows": 212,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     },
     "tlStockRaw": {
       "url": "https://mb.gov.ct.tr/tr/dibs-stoku",
@@ -23,15 +23,15 @@
       "rows": 68,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     },
     "usdStockRaw": {
       "url": "https://mb.gov.ct.tr/tr/node/4718",
       "status": "ok",
-      "rows": 60,
+      "rows": 61,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     },
     "eurStockRaw": {
       "url": "https://mb.gov.ct.tr/tr/node/4779",
@@ -39,7 +39,7 @@
       "rows": 47,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     },
     "gbpStockRaw": {
       "url": "https://mb.gov.ct.tr/tr/node/5694",
@@ -47,7 +47,7 @@
       "rows": 24,
       "httpStatus": 200,
       "headersFound": 0,
-      "lastSuccess": "2026-12-08 07:30:30"
+      "lastSuccess": "2026-12-09 07:41:37"
     }
   },
   "tlRaw": [
@@ -964,14 +964,27 @@
       "38,00",
       "38,00",
       "43,77"
+    ],
+    [
+      "KKB050327T313",
+      "04/12/2026",
+      "05/03/2027",
+      "91",
+      "gün",
+      "87.579.178",
+      "87.579.178",
+      "38,00",
+      "38,00",
+      "38,00",
+      "43,77"
     ]
   ],
   "tlRaw_headers": [],
   "tlRaw_debug": {
     "httpStatus": 200,
     "headers": [],
-    "totalRowsInTable": 72,
-    "dataRowsExtracted": 71,
+    "totalRowsInTable": 73,
+    "dataRowsExtracted": 72,
     "rawSnippet": "<!DOCTYPE html>\n<html lang=\"tr\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<noscript><link rel=\"stylesheet\" href=\"/core/themes/claro/css/components/dropbutton-noscript.css?tpim7e\" />\n</noscript><link rel=\"icon\" href=\"/core/misc/favicon.ico\" type=\"image/vnd.microsoft.icon\" />\n<link rel=\"alternate\" hreflang=\"tr\" href=\"https://mb.gov.ct.tr/tr/dibs-ihaleleri\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://mb.gov.ct.tr/en/node/3823\" />\n<link rel=\"canonical\" href=\"https://mb.gov.ct.tr/tr/dibs-ihaleleri\" />\n<link rel=\"shortlink\" href=\"https://mb.gov.ct.tr/tr/node/3823\" />\n\n    <title>Türk Lirası Cinsinden DİBS İhalelerine İlişkin Veriler - TÜM YILLAR | KKTC Merkez Bankası</title>\n    <link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_cMH41wRR70VzClQ1E4YI_OJI1hmDrxmDZ40C63FPbnE.css?delta=0&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_PXJ4YtwqjrKMyqhlGrvr4VhGHRMGaXCNWRqC8-fvU74.css?delta=1&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.17/jquery.bxslider.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_iqj0FjVRzNkq_QBmeyytHDfVie3p6-2eEjaS7PlozZk.css?delta="
   },
   "fxRaw": [
@@ -4128,14 +4141,29 @@
       "5,85",
       "5,85",
       "5,93"
+    ],
+    [
+      "KKB050327F292",
+      "ABD DOLARI",
+      "04/12/2026",
+      "05/03/2027",
+      "91",
+      "gün",
+      "3.033.658",
+      "3.033.658",
+      "154.090.387,12",
+      "4,50",
+      "4,50",
+      "4,50",
+      "4,58"
     ]
   ],
   "fxRaw_headers": [],
   "fxRaw_debug": {
     "httpStatus": 200,
     "headers": [],
-    "totalRowsInTable": 212,
-    "dataRowsExtracted": 211,
+    "totalRowsInTable": 213,
+    "dataRowsExtracted": 212,
     "rawSnippet": "<!DOCTYPE html>\n<html lang=\"tr\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<noscript><link rel=\"stylesheet\" href=\"/core/themes/claro/css/components/dropbutton-noscript.css?tpim7e\" />\n</noscript><link rel=\"icon\" href=\"/core/misc/favicon.ico\" type=\"image/vnd.microsoft.icon\" />\n<link rel=\"alternate\" hreflang=\"tr\" href=\"https://mb.gov.ct.tr/tr/node/4717\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://mb.gov.ct.tr/en/node/4717\" />\n<link rel=\"canonical\" href=\"https://mb.gov.ct.tr/tr/node/4717\" />\n<link rel=\"shortlink\" href=\"https://mb.gov.ct.tr/tr/node/4717\" />\n\n    <title>Yabancı Para Cinsinden DİBS İhalelelerine İlişkin Veriler- TÜM YILLAR | KKTC Merkez Bankası</title>\n    <link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_cMH41wRR70VzClQ1E4YI_OJI1hmDrxmDZ40C63FPbnE.css?delta=0&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_PXJ4YtwqjrKMyqhlGrvr4VhGHRMGaXCNWRqC8-fvU74.css?delta=1&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.17/jquery.bxslider.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_iqj0FjVRzNkq_QBmeyytHDfVie3p6-2eEjaS7PlozZk.css?delta=4&amp;la"
   },
   "tlStockRaw": [
@@ -4550,8 +4578,8 @@
     ],
     [
       "Aralık",
-      "437.895.890",
-      "439.391.781",
+      "525.475.068",
+      "526.970.959",
       "22.702.158.796"
     ]
   ],
@@ -4929,14 +4957,20 @@
       "36.916.075",
       "44.210.958",
       "117.527.884"
+    ],
+    [
+      "Aralık",
+      "3.033.658",
+      "3.030.904",
+      "117.530.637"
     ]
   ],
   "usdStockRaw_headers": [],
   "usdStockRaw_debug": {
     "httpStatus": 200,
     "headers": [],
-    "totalRowsInTable": 61,
-    "dataRowsExtracted": 60,
+    "totalRowsInTable": 62,
+    "dataRowsExtracted": 61,
     "rawSnippet": "<!DOCTYPE html>\n<html lang=\"tr\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<noscript><link rel=\"stylesheet\" href=\"/core/themes/claro/css/components/dropbutton-noscript.css?tpim7e\" />\n</noscript><link rel=\"icon\" href=\"/core/misc/favicon.ico\" type=\"image/vnd.microsoft.icon\" />\n<link rel=\"alternate\" hreflang=\"tr\" href=\"https://mb.gov.ct.tr/tr/node/4718\" />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://mb.gov.ct.tr/en/node/4718\" />\n<link rel=\"canonical\" href=\"https://mb.gov.ct.tr/tr/node/4718\" />\n<link rel=\"shortlink\" href=\"https://mb.gov.ct.tr/tr/node/4718\" />\n\n    <title>ABD Doları Cinsinden DİBS Stoku | KKTC Merkez Bankası</title>\n    <link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_cMH41wRR70VzClQ1E4YI_OJI1hmDrxmDZ40C63FPbnE.css?delta=0&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_PXJ4YtwqjrKMyqhlGrvr4VhGHRMGaXCNWRqC8-fvU74.css?delta=1&amp;language=tr&amp;theme=kktcmb&amp;include=eJyFkEEOgzAMBD9EyanviULiUivGjmxTQV9fDtBWXLhYmtFqV3KuUNBF77HRPCLHlnKNyAXY40CSa_iHLlNSCds1W3uWArsZSYZEN_OVkMcui0Jg0SkRvqGDxTddQ9G5Jep37Gr1PA1hEHFzTe0rFiMsoAefyhWsCRu-IE7Aczhx_-u7TCqk2gTZL6PHuM0N9IH23P6C_gGvG37y\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.17/jquery.bxslider.min.css\" />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_iqj0FjVRzNkq_QBmeyytHDfVie3p6-2eEjaS7PlozZk.css?delta=4&amp;language=tr&amp;theme=kktcmb&amp;include"
   },
   "eurStockRaw": [
@@ -5410,7 +5444,7 @@
       ],
       "title": "2026 Temmuz Genel Gelir Gider Raporu",
       "source_url": "https://maliye.gov.ct.tr/downloads/raporlar/genel-gelir-gider/2026-07-genel-gelir-gider-raporu.pdf",
-      "parsed_at": "2026-12-08 07:31:07"
+      "parsed_at": "2026-12-09 07:41:59"
     },
     "kpis": {
       "total_revenue": 83496006741.0,
@@ -9094,5 +9128,5 @@
       }
     }
   },
-  "budget_last_updated": "2026-12-08 07:31:07"
+  "budget_last_updated": "2026-12-09 07:42:00"
 }
